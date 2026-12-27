@@ -19,36 +19,44 @@ Ortak ilkeler: kişisel veri beceri dosyasına yazılmaz · rakam/kural uydurulm
 
 ## 1 dakikada dene
 
-Örnek için `almanca-resmi-yazisma` becerisini seçin. Kurduktan sonra şu isteği gönderin:
+Örnek: Çocuğunuz hasta ve okula yazmanız gerekiyor. `almanca-resmi-yazisma` becerisini [kurun](#kurulum), sonra şu isteği gönderin:
 
-> Bir kurumdan randevu istemek için kısa, resmi bir Almanca e-posta taslağı hazırla. Kurum adı, konu ve tarih verilmedi. Bilinmeyenleri köşeli parantezle bırak. Altına Türkçe açıklama ekle.
+> almanca-resmi-yazisma becerisini kullan. Çocuğum bugün hasta, okula gelemeyecek. Sınıf öğretmenine kısa bir Almanca e-posta taslağı hazırla. Adları ve tarihi vermedim; köşeli parantezle bırak. Kişiselleştirme sorusu sorma. Altına Türkçe açıklama ekle.
 
-**Beklenen çıktı biçimi (temsili):**
+**Gerçek çıktı** (Claude Code, 27.12.2026; Türkçe açıklama kısaltıldı):
 
 ```text
-Betreff: Bitte um einen Termin zu [Anliegen]
+Betreff: Krankmeldung [Name des Kindes], Klasse [Klasse], [Datum]
 
-Sehr geehrte Damen und Herren,
+Sehr geehrte Frau [Nachname] / Sehr geehrter Herr [Nachname],
 
-ich möchte einen Termin zu [Anliegen] vereinbaren.
-Bitte teilen Sie mir mit, welche Termine verfügbar sind.
+hiermit melde ich [Name des Kindes] aus der Klasse [Klasse] für heute,
+den [Datum], krankheitsbedingt ab.
+
+Über Hausaufgaben und Unterrichtsinhalte würde ich mich freuen.
 
 Mit freundlichen Grüßen
-[Name]
+[Vorname Nachname]
+[Telefonnummer]
 
-Ne yazdım: [Anliegen] için randevu istedim.
-Seçtiğim ton: Resmi ve kısa.
-Doldurman gereken yerler: [Anliegen], [Name].
-Göndermeden önce kontrol: Alıcıyı, konuyu ve adı doğrulayın.
+Ne yazdım: E-posta, çocuğun bugün hastalık nedeniyle okula gelemeyeceğini
+bildirir. Metin hastalığın türünü belirtmez.
+Göndermeden önce kontrol: Okulun hastalık bildirimi kuralını kontrol et.
 ```
 
-Bu örnek gerçek bir kuruma gönderilmedi. Beceri, eksik bilgileri doldurmadan taslak hazırlar. Göndermeden önce metni kontrol edin.
+Yanıt her seferinde biraz farklı olabilir. Beceri e-postayı göndermez; yalnız taslak hazırlar. Göndermeden önce metni kontrol edin.
 
 ## Kurulum
 
-**Hermes Agent:** İlgili `skills/<beceri>/SKILL.md` dosyasını Hermes'e (ör. Telegram'dan) gönderip "Bu dosyadaki metinle bu adla bir beceri oluştur" deyin, ya da Hermes'in beceri yönetimi komutlarını kullanın. Becerileri elle `~/.hermes/skills` altına kopyalamak yerine Hermes'in kendi beceri aracını kullanmanız önerilir.
+**Hermes Agent:** Terminalde tek komut yeterlidir:
 
-**Diğer ajanlar (Claude Code vb.):** `skills/<beceri>/` klasörünü ajanın beceri klasörüne kopyalayın.
+```bash
+hermes skills install cengizhan01-tech/almanya-turkce-ai-beceriler/skills/almanca-resmi-yazisma
+```
+
+Başka bir beceri için komutun son kelimesini [tablodaki](#beceriler) adla değiştirin. Hermes, beceriyi kurmadan önce güvenlik taramasından geçirir. Kurmadan önce okumak için `install` yerine `inspect` yazın.
+
+**Claude Code:** `skills/<beceri>/` klasörünü `~/.claude/skills/` altına kopyalayın. `SKILL.md` destekleyen diğer ajanlarda o ajanın beceri klasörünü kullanın.
 
 İlk kullanımda her beceri, dosyanın başındaki **KİŞİSELLEŞTİRME** bölümüne göre birkaç kısa soru sorar (hitap, öncelikler, haftalık zaman vb.).
 
