@@ -74,7 +74,7 @@ Hata bulduysanız veya bir öneriniz varsa [Issue açın](https://github.com/cen
 
 ## Lisans
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) — kaynak göstererek serbestçe kullanabilir, değiştirebilir ve paylaşabilirsiniz.
+Bu depodaki beceri metinleri [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) ile lisanslıdır: kaynak göstererek, lisansa bağlantı vererek ve değişiklikleri belirterek serbestçe kullanabilir, değiştirebilir ve paylaşabilirsiniz.
 
 ---
 
