@@ -1,12 +1,10 @@
 ---
 name: yatirim-karar-destegi
-description: Hisse, ETF, fon ve kripto için kurallı al-sat-tut yönlendirmesi (Almanya vergi kuralları dahil): puanlama, pozisyon sınırı, satış analizi, stres testi. Yatırım danışmanlığı değildir; karar kullanıcıdadır.
+description: "Hisse, ETF, fon ve kripto için kurallı al-sat-tut yönlendirmesi (Almanya vergi kuralları dahil): puanlama, pozisyon sınırı, satış analizi, stres testi. Yatırım danışmanlığı değildir; karar kullanıcıdadır."
 license: CC-BY-4.0
 ---
 
 > ⚠️ Bu beceri bilgilendirme amaçlıdır; hukuki, finansal veya vergi danışmanlığı yerine geçmez. Kurallar ve tutarlar değişebilir — her zaman güncel resmi kaynaktan doğrulayın.
-
-# YATIRIM KARAR DESTEĞİ" başlığından itibaren tüm metindir. Bu beceri para konusu olduğu için korumalı beceriler listesine ekle: benim onayım olmadan kendi kararınla değiştirme. Oluşturduktan sonra dosyayı tekrar okuyup eksiksiz kaydedildiğini doğrula ve bana 3 satırlık özet ver.
 
 ## KİŞİSELLEŞTİRME (ilk kullanımda doldur)
 Bu beceri genel bir şablondur. Kullanıcının kişisel bilgileri bu dosyaya YAZILMAZ; ajanın kendi belleğinden/profil dosyasından okunur veya ilk kullanımda sorulur (en fazla 2 soru):

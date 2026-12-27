@@ -1,6 +1,6 @@
 ---
 name: almanya-urun-arastirma
-description: Almanya pazarında ürün araştırma: Türkçe→Almanca terim köprüsü, fiyat geçmişi, sahte indirim ve sahte mağaza kontrolü, toplam maliyet, karşılaştırma tablosu, zamanlama ve garanti/iade.
+description: "Almanya pazarında ürün araştırma: Türkçe→Almanca terim köprüsü, fiyat geçmişi, sahte indirim ve sahte mağaza kontrolü, toplam maliyet, karşılaştırma tablosu, zamanlama ve garanti/iade."
 license: CC-BY-4.0
 ---
 

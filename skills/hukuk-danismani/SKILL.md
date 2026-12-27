@@ -1,12 +1,10 @@
 ---
 name: hukuk-danismani
-description: Almanya'da aile hukuku ve günlük hukuki konularda Türkçe yön gösterme: velayet, nafaka, itiraz süreleri, tüketici hakları, Mahnung, trafik cezası, kira, belge okuma. Avukatlık hizmeti değildir.
+description: "Almanya'da aile hukuku ve günlük hukuki konularda Türkçe yön gösterme: velayet, nafaka, itiraz süreleri, tüketici hakları, Mahnung, trafik cezası, kira, belge okuma. Avukatlık hizmeti değildir."
 license: CC-BY-4.0
 ---
 
 > ⚠️ Bu beceri bilgilendirme amaçlıdır; hukuki, finansal veya vergi danışmanlığı yerine geçmez. Kurallar ve tutarlar değişebilir — her zaman güncel resmi kaynaktan doğrulayın.
-
-# HUKUK DANIŞMANI" başlığından itibaren tüm metindir. Oluşturduktan sonra dosyayı tekrar okuyup eksiksiz kaydedildiğini doğrula ve bana 3 satırlık özet ver.
 
 ## KİŞİSELLEŞTİRME (ilk kullanımda doldur)
 Bu beceri genel bir şablondur. Kullanıcının kişisel bilgileri bu dosyaya YAZILMAZ; ajanın kendi belleğinden/profil dosyasından okunur veya ilk kullanımda sorulur (en fazla 2 soru):

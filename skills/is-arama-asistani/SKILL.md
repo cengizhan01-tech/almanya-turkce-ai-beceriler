@@ -1,12 +1,10 @@
 ---
 name: is-arama-asistani
-description: Almanya'da iş arama: ilan bulma ve puanlama, Lebenslauf/Anschreiben, başvuru takibi, mülakat hazırlığı, maaş pazarlığı, güvenli iş değişimi ve Weiterbildung yolları.
+description: "Almanya'da iş arama: ilan bulma ve puanlama, Lebenslauf/Anschreiben, başvuru takibi, mülakat hazırlığı, maaş pazarlığı, güvenli iş değişimi ve Weiterbildung yolları."
 license: CC-BY-4.0
 ---
 
 > ⚠️ Bu beceri bilgilendirme amaçlıdır; hukuki, finansal veya vergi danışmanlığı yerine geçmez. Kurallar ve tutarlar değişebilir — her zaman güncel resmi kaynaktan doğrulayın.
-
-# İŞ ARAMA ASİSTANI" başlığından itibaren tüm metindir. Kaydettikten sonra tekrar okuyup eksiksiz olduğunu doğrula ve 3 satırlık özet ver.
 
 ## KİŞİSELLEŞTİRME (ilk kullanımda doldur)
 Bu beceri genel bir şablondur. Kullanıcının kişisel bilgileri bu dosyaya YAZILMAZ; ajanın kendi belleğinden/profil dosyasından okunur veya ilk kullanımda sorulur (en fazla 2 soru):

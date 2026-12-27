@@ -1,6 +1,6 @@
 ---
 name: ekonomi-finans-asistani
-description: Almanya'da kişisel finans rehberi: banka, bütçe, borç, birikim, maaş bordrosu, Minijob, Steuererklärung, sigorta, emeklilik, aile yardımları, ekonomi haberleri. Finans/vergi danışmanlığı değildir.
+description: "Almanya'da kişisel finans rehberi: banka, bütçe, borç, birikim, maaş bordrosu, Minijob, Steuererklärung, sigorta, emeklilik, aile yardımları, ekonomi haberleri. Finans/vergi danışmanlığı değildir."
 license: CC-BY-4.0
 ---
 
